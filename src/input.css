@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: "grotesque-regular";
+    src: url('../assets/font/BasisGrotesqueArabicPro-Regular.ttf')
+}
+
+@font-face {
+    font-family: "grotesque-bold";
+    src: url('../assets/font/BasisGrotesqueArabicPro-Bold.ttf')
+}
+
+@font-face {
+    font-family: "freight";
+    src: url('../assets/font/fonnts.com-Freight-Text-Pro-Black.otf')
+}
+
+@theme {
+    --font-grotesque-regular: "grotesque-regular";
+    --font-grotesque-bold: "grotesque-bold";
+    --font-freight: "freight";
+}

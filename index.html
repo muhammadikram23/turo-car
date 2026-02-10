@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turo car rental marketplace | Car rentals reimagined</title>
+    <link rel="stylesheet" href="./src/output.css">
+</head>
+<body class="font-grotesque-regular overflow-x-hidden">
+    <div class="text-center p-3 md:text-[1rem] text-[0.8rem] bg-[#f4f4f4]">
+        <a href="#" class="underline cursor-pointer">Introducing flexible and affordable monthly rentals</a>
+    </div>
+    <!-- header started  -->
+    <header class="px-[5vw] text-gray-700 sticky top-0 bg-white">
+        <nav class="flex justify-between p-3">
+            <div>
+                <img src="./assets/images/logo.jpg" alt="">
+            </div>
+            <div class="flex gap-5">
+                <button class="md:text-[0.8rem] text-[0.6rem] border border-gray-500 rounded px-2 cursor-pointer">Why choose Turo</button>
+                <button class="hover:bg-gray-200 cursor-pointer p-2 rounded-lg">
+                    <i class="fa-solid fa-bars"></i>
+                    <i class="fa-regular fa-user"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+    <!-- header ended -->
+
+    <main class="mx-[5vw]">
+        <!-- first section started  -->
+         <section class="bg-[#007695] text-center py-10 rounded-2xl md:mt-5">
+            <div>
+                <p class="font-freight text-white text-[2rem] md:text-[3rem]">Skip the rental car counter</p>
+            </div>
+            <div class="font-grotesque-regular text-white pb-5">
+                <p>
+                    Rent just about any car, just about anywhere
+                </p>
+            </div>
+            <div class="bg-white hidden lg:flex mx-[7vw] py-5 items-center mb-5">
+                <div class="text-start text-[1rem] md:px-5 px-2 border-r border-gray-400 text-gray-500 w-[30%]">
+                    <label for="address">Where</label><br>
+                    <input type="text" name="address" placeholder="City, airport, address or hotel"
+                    class="w-full" >
+                </div>
+                <div class="text-start md:text-[1rem] md:px-5 px-2 border-r border-gray-400 text-gray-500 w-[30%]">
+                    <label for="from">From</label><br>
+                    <div class="flex justify-between">
+                        <button class="cursor-pointer">
+                        Add dates<i class="fa-solid fa-caret-down ml-3"></i>
+                    </button>
+                    <button class="cursor-pointer">
+                        Add time<i class="fa-solid fa-caret-down ml-3"></i>
+                    </button>
+                    </div>
+                </div>
+                <div class="text-start md:text-[1rem] md:px-5 px-2 border-r border-gray-400 text-gray-500 w-[30%]">
+                    <label for="from">Until</label><br>
+                    <div class="flex justify-between">
+                        <button class="cursor-pointer">
+                        Add dates<i class="fa-solid fa-caret-down ml-3"></i>
+                    </button>
+                    <button class="cursor-pointer">
+                        Add time<i class="fa-solid fa-caret-down ml-3"></i>
+                    </button>
+                    </div>
+                </div>
+                <div class="bg-[#593cfb] ml-3 p-2 rounded-2xl cursor-pointer">
+                <i class="fa-solid fa-magnifying-glass text-white text-[1.5rem] p-1"></i>
+                </div>
+            </div>
+            <div class="lg:hidden mx-[10vw] mb-5" >
+                <div class="flex bg-white justify-between p-2  rounded-[10px]">
+                    <input type="search" placeholder="Search anywhere" class="text-gray-500">
+                    <div class="bg-[#593cfb] ml-3 p-2 rounded-2xl cursor-pointer">
+                <i class="fa-solid fa-magnifying-glass text-white text-[1.5rem] p-1"></i>
+                </div>
+                </div>
+            </div>
+            <div>
+                <button class="font-grotesque-regular px-5 py-2 bg-white rounded-lg cursor-pointer">
+                    <span class="border-r px-2 border-gray-400">Get to know Turo</span> 
+                    <i class="fa-solid fa-caret-right"></i>
+                </button>   
+            </div>
+         </section>
+        <!-- first section ended -->
+
+        <div class="flex overflow-x-scroll gap-10 my-5 font-grotesque-regular md:justify-center">
+            <div class="hover:bg-gray-100 p-3 rounded-2xl active:bg-black active:text-white cursor-pointer text-center">
+                <i class="fa-solid fa-car"></i> All
+            </div>
+            <div class="hover:bg-gray-100 p-3 rounded-2xl active:bg-black active:text-white cursor-pointer text-center">
+                <i class="fa-solid fa-plane"></i> Airports
+            </div>
+            <div class="hover:bg-gray-100 p-3 rounded-2xl active:bg-black active:text-white cursor-pointer text-center">
+                <i class="fa-regular fa-calendar"></i> Monthly
+            </div>
+            <div class="hover:bg-gray-100 p-3 rounded-2xl active:bg-black active:text-white cursor-pointer text-center">
+                <i class="fa-solid fa-location-dot"></i> Nearby
+            </div>
+            <div class="hover:bg-gray-100 p-3 rounded-2xl active:bg-black active:text-white cursor-pointer text-center">
+                <i class="fa-solid fa-angles-right"></i> Delivered
+            </div>
+            <div class="hover:bg-gray-100 p-3 rounded-2xl active:bg-black active:text-white cursor-pointer text-center">
+                <i class="fa-solid fa-city"></i> Cities
+            </div>
+        </div>
+
+        <!-- luxury section started  -->
+         <section>
+            <div class="flex justify-between font-grotesque-bold md:text-[1.4rem] items-center text-[1rem] my-5">
+                <div>
+                    <h2 class="font-extrabold">Monthly luxury car rentals in Denver <i class="fa-solid fa-angle-right"></i></h2>
+                </div>
+                <div class="flex gap-5 text-gray-400">
+                    <div class=" border rounded-[5px] cursor-pointer">
+                        <i class="fa-solid fa-angle-left"></i>
+                    </div>
+                    <div class="border rounded-[5px] cursor-pointer">
+                        <i class="fa-solid fa-angle-right"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- card div started  -->
+             <div class="flex gap-x-5 overflow-x-scroll">
+                <div class="h-[60vh] md:w-auto lg:w-auto flex flex-col">
+                    <div>
+                        <img src="https://images.turo.com/media/vehicle/images/RxIs-zIeSROay-6gyUorrw.291x194.jpg" alt="luxury car 1 Pic" class="rounded-2xl">
+                    </div>
+                    <div class="flex-1 flex flex-col place-content-between p-2">
+                        <div class="font-grotesque-bold mt-2 w-[30vw] md:w-auto">
+                            <p class="text-[1.2rem] md:text-[1.5rem]">Tesla Model S 2021</p>
+                            <p>5.0 <span class="text-[#593CFB]"><i class="fa-solid fa-star"></i> </span>
+                            <span class="font-thin text-gray-400 font-grotesque-regular">(45 trips)</span></p>
+                        </div>
+                        <div class="font-grotesque-regular flex justify-between ">
+                            <div class="text-[#01764D] bg-[#DCF7EA] cursor-pointer hidden md:block">
+                                Save $832/mo
+                            </div>
+                            <div class="font-bold font-grotesque-bold cursor-pointer">
+                                $1,307/month
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="h-[60vh] flex flex-col">
+                    <div>
+                        <img src="https://images.turo.com/media/vehicle/images/VEnLlX0bQ5CE8RRyfkGEnA.291x194.jpg" alt="Chevrolet Silverado EV 2025" class="rounded-2xl">
+                    </div>
+                    <div class="flex-1 flex flex-col place-content-between p-2">
+                        <div class="font-grotesque-bold mt-2 w-[30vw] md:w-auto">
+                            <p class="text-[1.2rem] md:text-[1.5rem]">Chevrolet Silverado EV <br> 2025</p>
+                            <p>3.5<span class="text-[#593CFB]"><i class="fa-solid fa-star"></i> </span>
+                            <span class="font-thin text-gray-400 font-grotesque-regular">(4 trips)</span></p>
+                        </div>
+                        <div class="font-grotesque-regular flex justify-between">
+                            <div class="text-[#01764D] bg-[#DCF7EA] cursor-pointer hidden md:block">
+                                 Save $1,152/mo
+                            </div>
+                            <div class="font-bold font-grotesque-bold cursor-pointer">
+                               $1,152/month
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="h-[60vh] flex flex-col">
+                    <div>
+                        <img src="https://images.turo.com/media/vehicle/images/E7nFoTN7T5KnZPRSpksftQ.291x194.jpg" alt="Rivian R1S 2023" class="rounded-2xl">
+                    </div>
+                    <div class="flex-1 flex flex-col place-content-between p-2">
+                        <div class="font-grotesque-bold mt-2 w-[30vw] md:w-auto">
+                            <p class="text-[1.2rem] md:text-[1.5rem]">Rivian R1S 2023</p>
+                            <p>4.91<span class="text-[#593CFB]"><i class="fa-solid fa-star"></i> </span>
+                            <span class="font-thin text-gray-400 font-grotesque-regular">(133 trips)</span></p>
+                        </div>
+                        <div class="font-grotesque-regular flex justify-between">
+                            <div class="text-[#01764D] bg-[#DCF7EA] cursor-pointer hidden md:block">
+                                 Save $1,495/mo
+                            </div>
+                            <div class="font-bold font-grotesque-bold cursor-pointer">
+                               $1,495/month
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="h-[60vh] flex flex-col">
+                    <div>
+                        <img src="https://images.turo.com/media/vehicle/images/Ko40FGkiR_OvQC2uV361oA.291x194.heic" alt="luxury car 1 Pic" class="rounded-2xl">
+                    </div>
+                    <div class="flex-1 flex flex-col place-content-between p-2">
+                        <div class="font-grotesque-bold mt-2 w-[30vw] md:w-auto">
+                            <p class="text-[1.2rem] md:text-[1.5rem]">Rivian R1S 2023</p>
+                            <p class="text-[1.2rem] font-grotesque-regular text-gray-700">New listing</p>
+                        </div>
+                        <div class="font-grotesque-regular flex justify-between">
+                            <div class="text-[#01764D] bg-[#DCF7EA] cursor-pointer hidden md:block">
+                                 Save $832/mo
+                            </div>
+                            <div class="font-bold font-grotesque-bold cursor-pointer">
+                               $1,307/month
+                            </div>
+                        </div>
+                    </div>
+                </div>
+             </div>
+            <!-- card div ended -->
+         </section>
+        <!-- luxury section ended -->
+
+        <!-- Trucks detail section started  -->
+         <section>
+            <div class="flex justify-between font-grotesque-bold md:text-[1.4rem] items-center text-[1rem] my-5">
+                <div>
+                    <h2 class="font-extrabold">Truck rental in Dallas <i class="fa-solid fa-angle-right"></i></h2>
+                </div>
+                <div class="flex gap-5 text-gray-400">
+                    <div class=" border rounded-[5px] cursor-pointer">
+                        <i class="fa-solid fa-angle-left"></i>
+                    </div>
+                    <div class="border rounded-[5px] cursor-pointer">
+                        <i class="fa-solid fa-angle-right"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- card div started  -->
+             <div class="flex gap-x-5 overflow-x-scroll">
+                <div class="h-[60vh] md:w-auto lg:w-auto flex flex-col">
+                    <div>
+                        <img src="https://images.turo.com/media/vehicle/images/3q8nx5KHTGuBVMDFTuoTQw.291x194.heic" alt="Tesla Cybertruck" class="rounded-2xl ">
+                    </div>
+                    <div class="flex-1 flex flex-col place-content-between p-2">
+                        <div class="font-grotesque-bold mt-2 w-[30vw] md:w-[20vw]">
+                            <p class="text-[1.2rem] md:text-[1.5rem]">Tesla Cybertruck 2025</p>
+                            <p>4.95 <span class="text-[#593CFB]"><i class="fa-solid fa-star"></i> </span>
+                            <span class="font-thin text-gray-400 font-grotesque-regular">(20 trips)</span></p>
+                        </div>
+                        <div class="font-grotesque-regular flex justify-between ">
+                            <div class="text-[#01764D] bg-[#DCF7EA] cursor-pointer hidden md:block">
+                                Save $36
+                            </div>
+                            <div class="font-bold font-grotesque-bold cursor-pointer">
+                                $404 for 3 days
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="h-[60vh] flex flex-col">
+                    <div>
+                        <img src="https://images.turo.com/media/vehicle/images/FoQlKoOhTXibO5ETeOaGlQ.291x194.jpg" alt="Ram 1500 2020" class="rounded-2xl">
+                    </div>
+                    <div class="flex-1 flex flex-col place-content-between p-2">
+                        <div class="font-grotesque-bold mt-2 w-[30vw] md:w-[20vw]">
+                            <p class="text-[1.2rem] md:text-[1.5rem]">Ram 1500 2020</p>
+                            <p>4.88<span class="text-[#593CFB]"><i class="fa-solid fa-star"></i> </span>
+                            <span class="font-thin text-gray-400 font-grotesque-regular">(231 trips)</span></p>
+                        </div>
+                        <div class="font-grotesque-regular flex justify-between">
+                            <div class="text-[#01764D] bg-[#DCF7EA] cursor-pointer hidden md:block">
+                                 
+                            </div>
+                            <div class="font-bold font-grotesque-bold cursor-pointer">
+                               $318 for 3 days
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="h-[60vh] flex flex-col">
+                    <div>
+                        <img src="https://images.turo.com/media/vehicle/images/Qn2loU-fRn-VeHlnWcZM_A.291x194.jpg" alt="Ram 1500 2022" class="rounded-2xl">
+                    </div>
+                    <div class="flex-1 flex flex-col place-content-between p-2">
+                        <div class="font-grotesque-bold mt-2 w-[30vw] md:w-[20vw]">
+                            <p class="text-[1.2rem] md:text-[1.5rem]">Ram 1500 2022</p>
+                            <p>5.0<span class="text-[#593CFB]"><i class="fa-solid fa-star"></i> </span>
+                            <span class="font-thin text-gray-400 font-grotesque-regular">(73 trips)</span></p>
+                        </div>
+                        <div class="font-grotesque-regular flex justify-between">
+                            <div class="text-[#01764D] bg-[#DCF7EA] cursor-pointer hidden md:block">
+                                 
+                            </div>
+                            <div class="font-bold font-grotesque-bold cursor-pointer">
+                               $221 for 3 days
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="h-[60vh] flex flex-col">
+                    <div>
+                        <img src="https://images.turo.com/media/vehicle/images/A1xDP6dpTUCw6XR89X751A.291x194.jpg" alt="luxury car 1 Pic" class="rounded-2xl">
+                    </div>
+                    <div class="flex-1 flex flex-col place-content-between p-2">
+                        <div class="font-grotesque-bold mt-2 w-[30vw] md:w-[20vw]">
+                            <p class="text-[1.2rem] md:text-[1.5rem]">Chevrolet Silverado 1500 2023/p>
+                            <p>4.99<span class="text-[#593CFB]"><i class="fa-solid fa-star"></i> </span>
+                            <span class="font-thin text-gray-400 font-grotesque-regular">(113 trips)</span></p>
+                        </div>
+                        <div class="font-grotesque-regular flex justify-between">
+                            <div class="text-[#01764D] bg-[#DCF7EA] cursor-pointer hidden md:block">
+                                 
+                            </div>
+                            <div class="font-bold font-grotesque-bold cursor-pointer">
+                               $376 for 3 days
+                            </div>
+                        </div>
+                    </div>
+                </div>
+             </div>
+            <!-- card div ended -->
+         </section>
+        <!-- Trucks detail section ended -->
+
+        <!-- Monthly car rentals section started  -->
+          <section>
+            <div class="flex justify-between font-grotesque-bold md:text-[1.4rem] items-center text-[1rem] my-5">
+                <div>
+                    <h2 class="font-extrabold">Monthly car rentals in Denver <i class="fa-solid fa-angle-right"></i></h2>
+                </div>
+                <div class="flex gap-5 text-gray-400">
+                    <div class=" border rounded-[5px] cursor-pointer">
+                        <i class="fa-solid fa-angle-left"></i>
+                    </div>
+                    <div class="border rounded-[5px] cursor-pointer">
+                        <i class="fa-solid fa-angle-right"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- card div started  -->
+             <div class="flex gap-x-5 overflow-x-scroll">
+                <div class="h-[60vh] md:w-auto lg:w-auto flex flex-col">
+                    <div>
+                        <img src="https://images.turo.com/media/vehicle/images/8-66y0xMRpu9JSfUhN03wg.291x194.jpg" alt="Nissan LEAF 2025" class="rounded-2xl ">
+                    </div>
+                    <div class="flex-1 flex flex-col place-content-between p-2">
+                        <div class="font-grotesque-bold mt-2 w-[30vw] md:w-auto">
+                            <p class="text-[1.2rem] md:text-[1.5rem]">Nissan LEAF 2025</p>
+                            <p>4.94 <span class="text-[#593CFB]"><i class="fa-solid fa-star"></i> </span>
+                            <span class="font-thin text-gray-400 font-grotesque-regular">(19 trips)</span></p>
+                        </div>
+                        <div class="font-grotesque-regular flex justify-between ">
+                            <div class="text-[#01764D] bg-[#DCF7EA] cursor-pointer hidden md:block">
+                                Save $518/mo
+                            </div>
+                            <div class="font-bold font-grotesque-bold cursor-pointer">
+                                $518/month
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="h-[60vh] flex flex-col">
+                    <div>
+                        <img src="https://images.turo.com/media/vehicle/images/dJ6IzX22Q9--lP4nFIMV7w.291x194.jpg" alt="Hyundai Kona 2020" class="rounded-2xl">
+                    </div>
+                    <div class="flex-1 flex flex-col place-content-between p-2">
+                        <div class="font-grotesque-bold mt-2 w-[30vw] md:w-auto">
+                            <p class="text-[1.2rem] md:text-[1.5rem]">Hyundai Kona 2020</p>
+                            <p class="text-[1.2rem] font-grotesque-regular text-gray-700">New listing</p>
+                        </div>
+                        <div class="font-grotesque-regular flex justify-between">
+                            <div class="text-[#01764D] bg-[#DCF7EA] cursor-pointer hidden md:block">
+                                 $644/mo
+                            </div>
+                            <div class="font-bold font-grotesque-bold cursor-pointer">
+                               $644/month
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="h-[60vh] flex flex-col">
+                    <div>
+                        <img src="https://images.turo.com/media/vehicle/images/EaQI0KEbSzyYlj1ip132Aw.291x194.jpg" alt="Toyota RAV4 Hybrid 2023" class="rounded-2xl">
+                    </div>
+                    <div class="flex-1 flex flex-col place-content-between p-2">
+                        <div class="font-grotesque-bold mt-2 w-[30vw] md:w-auto">
+                            <p class="text-[1.2rem] md:text-[1.5rem]">Toyota RAV4 Hybrid 2023</p>
+                            <p>5.0<span class="text-[#593CFB]"><i class="fa-solid fa-star"></i> </span>
+                            <span class="font-thin text-gray-400 font-grotesque-regular">(17 trips)</span></p>
+                        </div>
+                        <div class="font-grotesque-regular flex justify-between">
+                            <div class="text-[#01764D] bg-[#DCF7EA] cursor-pointer hidden md:block">
+                                 Save $923/mo
+                            </div>
+                            <div class="font-bold font-grotesque-bold cursor-pointer">
+                               $738/month
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="h-[60vh] flex flex-col">
+                    <div>
+                        <img src="https://images.turo.com/media/vehicle/images/JD5Qef2JTOm9ouwFhxsURg.291x194.jpg" alt="Tesla Model 3 2018" class="rounded-2xl">
+                    </div>
+                    <div class="flex-1 flex flex-col place-content-between p-2">
+                        <div class="font-grotesque-bold mt-2 w-[30vw] md:w-auto">
+                            <p class="text-[1.2rem] md:text-[1.5rem]">Tesla Model 3 2018</p>
+                            <p>4.89<span class="text-[#593CFB]"><i class="fa-solid fa-star"></i> </span>
+                            <span class="font-thin text-gray-400 font-grotesque-regular">(20 trips)</span></p>
+                        </div>
+                        <div class="font-grotesque-regular flex justify-between">
+                            <div class="text-[#01764D] bg-[#DCF7EA] cursor-pointer hidden md:block">
+                                 Save $671/mo
+                            </div>
+                            <div class="font-bold font-grotesque-bold cursor-pointer">
+                               $671/month
+                            </div>
+                        </div>
+                    </div>
+                </div>
+             </div>
+            <!-- card div ended -->
+         </section>
+        <!-- Monthly car rentals section ended -->
+
+        <!-- Newer car rental section started  -->
+         <section>
+            <div class="flex justify-between font-grotesque-bold md:text-[1.4rem] items-center text-[1rem] my-5">
+                <div>
+                    <h2 class="font-extrabold">Newer car rental at Orlando (MCO) airport<i class="fa-solid fa-angle-right"></i></h2>
+                </div>
+                <div class="flex gap-5 text-gray-400">
+                    <div class=" border rounded-[5px] cursor-pointer">
+                        <i class="fa-solid fa-angle-left"></i>
+                    </div>
+                    <div class="border rounded-[5px] cursor-pointer">
+                        <i class="fa-solid fa-angle-right"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- card div started  -->
+             <div class="flex gap-x-5 overflow-x-scroll">
+                <div class="h-[60vh] md:w-auto lg:w-auto flex flex-col">
+                    <div>
+                        <img src="https://images.turo.com/media/vehicle/images/IVhVkndLRRKaQHIyt5FrKQ.291x194.heic" alt="Chevrolet Trax 2026" class="rounded-2xl ">
+                    </div>
+                    <div class="flex-1 flex flex-col place-content-between p-2">
+                        <div class="font-grotesque-bold mt-2 w-[30vw] md:w-auto">
+                            <p class="text-[1.2rem] md:text-[1.5rem]">Hyundai Kona 2020</p>
+                            <p class="text-[1.2rem] font-grotesque-regular text-gray-700">New listing</p>
+                        </div>
+                        <div class="font-grotesque-regular flex justify-between ">
+                            <div class="text-[#01764D] bg-[#DCF7EA] cursor-pointer hidden md:block">
+                                Save $5
+                            </div>
+                            <div class="font-bold font-grotesque-bold cursor-pointer">
+                                $170 for 3 days
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="h-[60vh] flex flex-col">
+                    <div>
+                        <img src="https://images.turo.com/media/vehicle/images/DBPKb079RMS06jCWKju_NQ.291x194.jpg" alt="Toyota Corolla 2026" class="rounded-2xl">
+                    </div>
+                    <div class="flex-1 flex flex-col place-content-between p-2">
+                        <div class="font-grotesque-bold mt-2 w-[30vw] md:w-[20vw]">
+                            <p class="text-[1.2rem] md:text-[1.5rem]">Toyota Corolla 2026</p>
+                            <p>5.0<span class="text-[#593CFB]"><i class="fa-solid fa-star"></i> </span>
+                            <span class="font-thin text-gray-400 font-grotesque-regular">(3 trips)</span></p>
+                        </div>
+                        <div class="font-grotesque-regular flex justify-between">
+                            <div class="text-[#01764D] bg-[#DCF7EA] cursor-pointer hidden md:block">
+                                 
+                            </div>
+                            <div class="font-bold font-grotesque-bold cursor-pointer">
+                               $150 for 3 days
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="h-[60vh] flex flex-col">
+                    <div>
+                        <img src="https://images.turo.com/media/vehicle/images/NJq3RgqCRda_dcRLdnSmFg.291x194.heic" alt="Honda Civic 2026" class="rounded-2xl">
+                    </div>
+                    <div class="flex-1 flex flex-col place-content-between p-2">
+                        <div class="font-grotesque-bold mt-2 w-[30vw] md:w-[20vw]">
+                            <p class="text-[1.2rem] md:text-[1.5rem]">Ram 1500 2022</p>
+                            <p>5.0<span class="text-[#593CFB]"><i class="fa-solid fa-star"></i> </span>
+                            <span class="font-thin text-gray-400 font-grotesque-regular">(13 trips)</span></p>
+                        </div>
+                        <div class="font-grotesque-regular flex justify-between">
+                            <div class="text-[#01764D] bg-[#DCF7EA] cursor-pointer hidden md:block">
+                                 Save $2
+                            </div>
+                            <div class="font-bold font-grotesque-bold cursor-pointer">
+                               $169 for 3 days
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="h-[60vh] flex flex-col">
+                    <div>
+                        <img src="https://images.turo.com/media/vehicle/images/0fNFKr-iQzCWaaIXuK0qGw.291x194.heic" alt="Toyota Camry Hybrid 2026" class="rounded-2xl">
+                    </div>
+                    <div class="flex-1 flex flex-col place-content-between p-2">
+                        <div class="font-grotesque-bold mt-2 w-[30vw] md:w-[20vw]">
+                            <p class="text-[1.2rem] md:text-[1.5rem]">Toyota Camry Hybrid 2026</p>
+                            <p>5.0<span class="text-[#593CFB]"><i class="fa-solid fa-star"></i> </span>
+                            <span class="font-thin text-gray-400 font-grotesque-regular">(1 trips)</span></p>
+                        </div>
+                        <div class="font-grotesque-regular flex justify-between">
+                            <div class="text-[#01764D] bg-[#DCF7EA] cursor-pointer hidden md:block">
+                                 Save $13
+                            </div>
+                            <div class="font-bold font-grotesque-bold cursor-pointer">
+                               $166 for 3 days
+                            </div>
+                        </div>
+                    </div>
+                </div>
+             </div>
+            <!-- card div ended -->
+         </section>
+        <!-- Newer car rental section ended -->
+    </main>
+
+    <!-- footer started  -->
+     <footer class="bg-[#f4f4f4] py-10 lg:px-[10vw] px-5 my-5">
+        <div class="font-grotesque-bold uppercase max-w-full text-gray-600 flex overflow-x-scroll lg:overflow-auto flex-nowrap gap-x-5 text-[0.8rem]">
+            <div><p>Vehicle Types</p></div>
+            <div><p>Makes & Models</p></div>
+            <div><p>US Cities</p></div>
+            <div><p>Airports</p></div>
+            <div><p>International Cities</p></div>
+            <div><p>States</p></div>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-6 text-[0.8rem] py-10">
+            <div>
+                <p class="cursor-pointer hover:underline leading-7">Car rental</p>
+                <p class="cursor-pointer hover:underline leading-7">Cargo van rental</p>
+                <p class="cursor-pointer hover:underline leading-7">Convertible car rental</p>
+                <p class="cursor-pointer hover:underline leading-7">Luxury car rental Charlotte</p>
+            </div>
+            <div>
+                <p class="cursor-pointer hover:underline leading-7">Minivan rental</p>
+                <p class="cursor-pointer hover:underline leading-7">Box truck rental</p>
+                <p class="cursor-pointer hover:underline leading-7">Electric car rental</p>
+                <p class="cursor-pointer hover:underline leading-7">Truck rental Austin</p>
+            </div>
+            <div>
+                <p class="cursor-pointer hover:underline leading-7">Luxury Car rental</p>
+                <p class="cursor-pointer hover:underline leading-7">Classic car rental</p>
+                <p class="cursor-pointer hover:underline leading-7">Luxury car rental Atlanta</p>
+                <p class="cursor-pointer hover:underline leading-7">Van rental Dallas</p>
+            </div>
+            <div>
+                <p class="cursor-pointer hover:underline leading-7">Truck rental</p>
+                <p class="cursor-pointer hover:underline leading-7">Sport car rental</p>
+                <p class="cursor-pointer hover:underline leading-7">Truck rental Atlanta</p>
+                <p class="cursor-pointer hover:underline leading-7">Luxury car rental Chicago</p>
+            </div>
+            <div>
+                <p class="cursor-pointer hover:underline leading-7">Van rental</p>
+                <p class="cursor-pointer hover:underline leading-7">SUV rental</p>
+                <p class="cursor-pointer hover:underline leading-7">Van rental Chicago</p>
+                <p class="cursor-pointer hover:underline leading-7">Truck rental Chicago</p>
+            </div>  
+        </div>
+        <div class="pb-10">
+            <button class="cursor-pointer text-[#593CFB] font-grotesque-bold">
+                Show more
+            </button>
+        </div> <hr class="text-gray-200">
+        <div class="py-10 hidden lg:flex lg:gap-20">
+            <div class="text-[0.8rem]">
+                <p class="font-bold text-[1rem] pb-5">Turo</p>
+                <p class="cursor-pointer hover:underline leading-7">About</p>
+                <p class="cursor-pointer hover:underline leading-7">Team</p>
+                <p class="cursor-pointer hover:underline leading-7">Policies</p>
+                <p class="cursor-pointer hover:underline leading-7">Careers</p>
+                <p class="cursor-pointer hover:underline leading-7">Press</p>
+                <p class="cursor-pointer hover:underline leading-7">OpenRoad</p>
+            </div>
+            <div class="text-[0.8rem]">
+                <p class="font-bold text-[1rem] pb-5">Locations</p>
+                <p class="cursor-pointer hover:underline leading-7">USA (EN)</p>
+                <p class="cursor-pointer hover:underline leading-7">Australia (EN)</p>
+                <p class="cursor-pointer hover:underline leading-7">Canada (EN)</p>
+                <p class="cursor-pointer hover:underline leading-7">Canada (FR)</p>
+                <p class="cursor-pointer hover:underline leading-7">France (FR)</p>
+                <p class="cursor-pointer hover:underline leading-7">UK (EN)</p>
+            </div>
+            <div class="text-[0.8rem]">
+                <p class="font-bold text-[1rem] pb-5">Explore</p>
+                <p class="cursor-pointer hover:underline leading-7">Why choose Turo</p>
+                <p class="cursor-pointer hover:underline leading-7">Weddings</p>
+                <p class="cursor-pointer hover:underline leading-7">Pitch a trip</p>
+                <p class="cursor-pointer hover:underline leading-7">Trust & safety</p>
+                <p class="cursor-pointer hover:underline leading-7">Get help</p>
+            </div>
+            <div class="text-[0.8rem]">
+                <p class="font-bold text-[1rem] pb-5">Hosting</p>
+                <p class="cursor-pointer hover:underline leading-7">List your car</p>
+                <p class="cursor-pointer hover:underline leading-7">Carculator</p>
+                <p class="cursor-pointer hover:underline leading-7">All-Star Hosts</p>
+                <p class="cursor-pointer hover:underline leading-7">Host tools</p>
+                <p class="cursor-pointer hover:underline leading-7">Insurance & protection</p>
+            </div>
+            <div>
+                <div class="flex gap-2 pb-5 items-center p-1">
+                    <div><i class="fa-brands fa-facebook md:text-[1.2rem]"></i></div>
+                    <div><i class="fa-brands fa-instagram md:text-[1.2rem]"></i></div>
+                    <div><i class="fa-brands fa-tiktok md:text-[1.2rem]"></i></div>
+                    <div><i class="fa-brands fa-youtube md:text-[1.2rem]"></i></div>
+                    <div>
+                        <button class="text-[0.6rem] p-1 rounded border hover:underline">BLOG</button>
+                    </div>
+                </div>
+                <div class="flex gap-5">
+                    <img src="https://static.tossdown.com/images/15a204d9-9623-4aea-8c7a-a4419417ee7e.webp"
+                        alt="app store">
+                    <img src="https://static.tossdown.com/images/c5c0daad-373c-4dd5-a8e8-6dcbbd142963.webp"
+                        alt="play store">
+                </div>
+                <div class="flex mt-5 items-center gap-1 text-[0.8rem] font-bold">
+                    <i class="fa-solid fa-caret-up"></i>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuczpAgHMViNivraCJMuefkAcd8g8j8ln0xg&s" alt="UK flag" class="w-7.5 rounded-[10px] border">
+                    English
+                </div>
+            </div>
+        </div>
+        <div class="lg:hidden ">
+            <div class="my-5">
+                <div>
+
+                </div>
+                <div>
+                <div class="flex gap-2 pb-5 items-center">
+                    <div><i class="fa-brands fa-facebook "></i></div>
+                    <div><i class="fa-brands fa-instagram "></i></div>
+                    <div><i class="fa-brands fa-tiktok "></i></div>
+                    <div><i class="fa-brands fa-youtube "></i></div>
+                    <div>
+                        <button class="text-[0.6rem] p-1 rounded border hover:underline">BLOG</button>
+                    </div>
+                </div>
+                <div class="flex gap-5">
+                    <img src="https://static.tossdown.com/images/15a204d9-9623-4aea-8c7a-a4419417ee7e.webp"
+                        alt="app store">
+                    <img src="https://static.tossdown.com/images/c5c0daad-373c-4dd5-a8e8-6dcbbd142963.webp"
+                        alt="play store">
+                </div>
+                <div class="flex mt-5 items-center gap-1 text-[0.8rem] font-bold">
+                    <i class="fa-solid fa-caret-up"></i>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuczpAgHMViNivraCJMuefkAcd8g8j8ln0xg&s" alt="UK flag" class="w-7.5 rounded-[10px] border">
+                    English
+                </div>
+            </div>
+                <div>
+
+                </div>
+            </div>
+            <div class="flex w-full justify-between py-3 border-t border-gray-200 cursor-pointer hover:bg-gray-200">
+                <div><p class="font-bold">Turo</p></div>
+                <div><i class="fa-solid fa-caret-down ml-3"></i></div>
+            </div>
+            <div class="flex w-full justify-between py-3 border-t border-gray-200 cursor-pointer hover:bg-gray-200">
+                <div><p class="font-bold">Locations</p></div>
+                <div><i class="fa-solid fa-caret-down ml-3"></i></div>
+            </div>
+            <div class="flex w-full justify-between py-3 border-t border-gray-200 cursor-pointer hover:bg-gray-200">
+                <div><p class="font-bold">Explore</p></div>
+                <div><i class="fa-solid fa-caret-down ml-3"></i></div>
+            </div>
+            <div class="flex w-full justify-between py-3 border-t border-gray-200 cursor-pointer hover:bg-gray-200">
+                <div><p class="font-bold">Hosting</p></div>
+                <div><i class="fa-solid fa-caret-down ml-3"></i></div>
+            </div>         
+        </div>
+        <div class="flex text-[0.6rem] md:text-[0.8rem] gap-5 flex-wrap mt-5">
+            <p>&copy;2026 Turo, Inc.</p>
+            <p class="cursor-pointer hover:underline">Terms</p>
+            <p class="cursor-pointer hover:underline">Privacy</p>
+            <p class="cursor-pointer hover:underline">Cookie preferences</p>
+            <p class="cursor-pointer hover:underline">Do not sell or share my personal information</p>
+        </div>
+     </footer>
+    <!-- footer ended -->
+
+    <script src="https://kit.fontawesome.com/b8d65bee47.js" crossorigin="anonymous"></script>
+</body>
+</html>
